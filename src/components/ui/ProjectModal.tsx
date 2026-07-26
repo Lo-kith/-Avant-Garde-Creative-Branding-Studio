@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import type { Project } from '../../types';
-import { X, ArrowLeft, ExternalLink, Award, CheckCircle2 } from 'lucide-react';
+import { X, ArrowLeft, Award } from 'lucide-react';
 import { useCursor } from '../../context/CursorContext';
 
 interface ProjectModalProps {

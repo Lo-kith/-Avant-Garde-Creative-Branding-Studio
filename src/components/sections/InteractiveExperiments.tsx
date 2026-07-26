@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import { EXPERIMENTS } from '../../data/experiments';
+import React from 'react';
 import { useCursor } from '../../context/CursorContext';
 import { MagneticText } from '../reactbits/MagneticText';
 import { Card3DTilt } from '../reactbits/Card3DTilt';
@@ -8,7 +7,6 @@ import { Terminal, Zap, RefreshCw, Eye } from 'lucide-react';
 
 export const InteractiveExperiments: React.FC = () => {
   const { setCursor, resetCursor } = useCursor();
-  const [activeExpId, setActiveExpId] = useState<string>('exp-1');
 
   const marqueeItems = [
     'BRAND IDENTITY',

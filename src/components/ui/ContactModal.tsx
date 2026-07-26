@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { X, Send, Sparkles, CheckCircle } from 'lucide-react';
-import { BRAND_DATA } from '../../data/brand';
 
 interface ContactModalProps {
   onClose: () => void;

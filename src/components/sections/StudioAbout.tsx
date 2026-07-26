@@ -1,7 +1,7 @@
 import React from 'react';
 import { BRAND_DATA } from '../../data/brand';
 import { useCursor } from '../../context/CursorContext';
-import { Compass, Globe2, Sparkles, Target } from 'lucide-react';
+import { Compass, Globe2, Target } from 'lucide-react';
 
 export const StudioAbout: React.FC = () => {
   const { setCursor, resetCursor } = useCursor();

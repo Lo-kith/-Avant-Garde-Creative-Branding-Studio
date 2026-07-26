@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { CursorProvider } from './context/CursorContext';
 import { CustomCursor } from './components/cursor/CustomCursor';
 import { Preloader } from './components/preloader/Preloader';

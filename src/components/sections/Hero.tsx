@@ -1,6 +1,5 @@
 import React, { useEffect, useRef } from 'react';
 import { useCursor } from '../../context/CursorContext';
-import { BRAND_DATA } from '../../data/brand';
 import { ArrowDown, Sparkles } from 'lucide-react';
 
 interface HeroProps {
